@@ -3,9 +3,8 @@
 
   const SVG_FONT = "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace";
 
-  // Static form backend endpoint (e.g., Formspree: 'https://formspree.io/f/yourFormId').
-  // Keeps your destination email address private on the provider's servers instead of in HTML/JS.
-  const CONTACT_FORM_ENDPOINT = '';
+  // Formspree AJAX endpoint — keeps the destination email address private on Formspree's servers.
+  const CONTACT_FORM_ENDPOINT = 'https://formspree.io/f/xgakbnqr';
 
   const CASE_ORDER = [
     'coownership',
@@ -418,8 +417,22 @@
   if (contactBackdrop) contactBackdrop.addEventListener('click', closeContactDrawer);
 
   if (contactForm) {
+    const contactFields = [
+      document.getElementById('contactName'),
+      document.getElementById('contactEmail'),
+      document.getElementById('contactMessage')
+    ].filter(Boolean);
+
+    contactFields.forEach((field) => {
+      field.addEventListener('input', () => {
+        field.removeAttribute('aria-invalid');
+      });
+    });
+
     contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
+
+      contactFields.forEach((field) => field.removeAttribute('aria-invalid'));
 
       const formData = new FormData(contactForm);
       const name = String(formData.get('name') || '').trim();
@@ -434,28 +447,25 @@
       }
 
       if (!name || !email || !message) {
+        if (!name && contactFields[0]) contactFields[0].setAttribute('aria-invalid', 'true');
+        if (!email && contactFields[1]) contactFields[1].setAttribute('aria-invalid', 'true');
+        if (!message && contactFields[2]) contactFields[2].setAttribute('aria-invalid', 'true');
         showContactStatus('Please complete your name, email address, and message.', 'is-error');
         return;
       }
 
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        if (contactFields[1]) contactFields[1].setAttribute('aria-invalid', 'true');
         showContactStatus('Please enter a valid email address.', 'is-error');
         return;
       }
 
-      if (!CONTACT_FORM_ENDPOINT) {
-        showContactStatus(
-          'Form endpoint not configured yet. Add your Formspree URL to CONTACT_FORM_ENDPOINT in app.js to deliver messages.',
-          'is-error'
-        );
-        return;
-      }
-
+      const endpoint = CONTACT_FORM_ENDPOINT || contactForm.getAttribute('action');
       contactSubmitBtn.disabled = true;
       contactSubmitBtn.textContent = 'Sending…';
 
       try {
-        const response = await fetch(CONTACT_FORM_ENDPOINT, {
+        const response = await fetch(endpoint, {
           method: 'POST',
           headers: {
             Accept: 'application/json',
@@ -473,7 +483,16 @@
           contactForm.reset();
           showContactStatus('Thank you — your message has been sent. I will follow up shortly.', 'is-success');
         } else {
-          showContactStatus('Unable to send right now. Please try again in a moment.', 'is-error');
+          let errorMessage = 'Unable to send right now. Please try again in a moment.';
+          try {
+            const payload = await response.json();
+            if (payload && Array.isArray(payload.errors) && payload.errors.length > 0) {
+              errorMessage = payload.errors.map((err) => err.message).join(' ');
+            }
+          } catch (_parseErr) {
+            // Fall back to generic message if response body isn't JSON
+          }
+          showContactStatus(errorMessage, 'is-error');
         }
       } catch (_err) {
         showContactStatus('Network error while sending. Please check your connection and try again.', 'is-error');
