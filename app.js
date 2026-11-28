@@ -3,6 +3,19 @@
 
   const SVG_FONT = "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace";
 
+  // Static form backend endpoint (e.g., Formspree: 'https://formspree.io/f/yourFormId').
+  // Keeps your destination email address private on the provider's servers instead of in HTML/JS.
+  const CONTACT_FORM_ENDPOINT = '';
+
+  const CASE_ORDER = [
+    'coownership',
+    'lifestyle-hotels',
+    'music-club',
+    'workspace-club',
+    'broadcast-studio',
+    'growth-commerce'
+  ];
+
   const CASE_STUDIES = {
     coownership: {
       sector: 'Hospitality & Co-Ownership · 11 Markets',
@@ -18,19 +31,19 @@
         '43% reduction in website bandwidth alongside 2FA & code-review security rollout'
       ],
       diagram: `<svg viewBox="0 0 560 130" role="img" aria-label="Architecture topology: Housekeeping Mobile and Billing and Compliance feed into the Core Ops and Finance Hub for 100+ properties, connected to the Enterprise AI Layer with 2 live data connectors." fill="none">
-        <rect x="8" y="16" width="150" height="40" fill="#FAFAFA" stroke="#111111"/>
-        <text x="83" y="40" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">Housekeeping Mobile</text>
-        <rect x="8" y="74" width="150" height="40" fill="#FAFAFA" stroke="#111111"/>
-        <text x="83" y="98" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">Billing &amp; Compliance</text>
-        <line x1="158" y1="36" x2="205" y2="65" stroke="#8A7662" stroke-width="1.5"/>
-        <line x1="158" y1="94" x2="205" y2="65" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="205" y="35" width="150" height="60" fill="#111111"/>
-        <text x="280" y="62" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#FAFAFA">Core Ops &amp; Finance Hub</text>
-        <text x="280" y="78" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#B29D87">100+ Properties</text>
-        <line x1="355" y1="65" x2="402" y2="65" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="402" y="35" width="150" height="60" fill="#FAFAFA" stroke="#111111"/>
-        <text x="477" y="62" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">Enterprise AI Layer</text>
-        <text x="477" y="78" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#5E5D58">2 Live Data Connectors</text>
+        <rect x="8" y="16" width="150" height="40" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="83" y="40" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">Housekeeping Mobile</text>
+        <rect x="8" y="74" width="150" height="40" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="83" y="98" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">Billing &amp; Compliance</text>
+        <line x1="158" y1="36" x2="205" y2="65" stroke="#6E5B48" stroke-width="1.5"/>
+        <line x1="158" y1="94" x2="205" y2="65" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="205" y="35" width="150" height="60" fill="#151413"/>
+        <text x="280" y="61" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#FAF9F7">Core Ops &amp; Finance Hub</text>
+        <text x="280" y="79" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#D5C4B2">100+ Properties</text>
+        <line x1="355" y1="65" x2="402" y2="65" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="402" y="35" width="150" height="60" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="477" y="61" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">Enterprise AI Layer</text>
+        <text x="477" y="79" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#4E4C48">2 Live Data Connectors</text>
       </svg>`
     },
     'lifestyle-hotels': {
@@ -46,17 +59,17 @@
         '100% of routine content updates transitioned in-house across 5 regional teams'
       ],
       diagram: `<svg viewBox="0 0 560 120" role="img" aria-label="Architecture topology: Modular Block CMS operated by 5 regional teams feeds 6 Brand Design Systems across UK, US, and LATAM, powering 10 Digital Flagships with a Direct Booking Engine." fill="none">
-        <rect x="10" y="30" width="155" height="60" fill="#111111"/>
-        <text x="87" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#FAFAFA">Modular Block CMS</text>
-        <text x="87" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#B29D87">5 Regional Teams</text>
-        <line x1="165" y1="60" x2="215" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="215" y="30" width="145" height="60" fill="#FAFAFA" stroke="#111111"/>
-        <text x="287" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">6 Brand Design Systems</text>
-        <text x="287" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#5E5D58">UK · US · LATAM</text>
-        <line x1="360" y1="60" x2="405" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="405" y="30" width="145" height="60" fill="#FAFAFA" stroke="#111111"/>
-        <text x="477" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">10 Digital Flagships</text>
-        <text x="477" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#5E5D58">Direct Booking Engine</text>
+        <rect x="10" y="30" width="155" height="60" fill="#151413"/>
+        <text x="87" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#FAF9F7">Modular Block CMS</text>
+        <text x="87" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#D5C4B2">5 Regional Teams</text>
+        <line x1="165" y1="60" x2="215" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="215" y="30" width="145" height="60" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="287" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">6 Brand Systems</text>
+        <text x="287" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#4E4C48">UK · US · LATAM</text>
+        <line x1="360" y1="60" x2="405" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="405" y="30" width="145" height="60" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="477" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">10 Flagships</text>
+        <text x="477" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#4E4C48">Direct Booking Engine</text>
       </svg>`
     },
     'music-club': {
@@ -72,19 +85,19 @@
         'Enabled distributed content publishing across Membership, Studio, and Marketing'
       ],
       diagram: `<svg viewBox="0 0 560 120" role="img" aria-label="Architecture topology: iOS Member App and Public and Club Web connect through a REST API and Headless layer integrating 8 vendors into CRM, Dining, and POS operations." fill="none">
-        <rect x="10" y="20" width="145" height="34" fill="#FAFAFA" stroke="#111111"/>
-        <text x="82" y="41" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">iOS Member App</text>
-        <rect x="10" y="66" width="145" height="34" fill="#FAFAFA" stroke="#111111"/>
-        <text x="82" y="87" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">Public &amp; Club Web</text>
-        <line x1="155" y1="37" x2="210" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <line x1="155" y1="83" x2="210" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="210" y="30" width="140" height="60" fill="#111111"/>
-        <text x="280" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#FAFAFA">REST API &amp; Headless</text>
-        <text x="280" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#B29D87">8 Vendor Integrations</text>
-        <line x1="350" y1="60" x2="405" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="405" y="30" width="145" height="60" fill="#FAFAFA" stroke="#111111"/>
-        <text x="477" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">CRM, Dining &amp; POS</text>
-        <text x="477" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#5E5D58">Front &amp; Back of House</text>
+        <rect x="10" y="20" width="145" height="34" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="82" y="41" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">iOS Member App</text>
+        <rect x="10" y="66" width="145" height="34" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="82" y="87" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">Public &amp; Club Web</text>
+        <line x1="155" y1="37" x2="210" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <line x1="155" y1="83" x2="210" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="210" y="30" width="140" height="60" fill="#151413"/>
+        <text x="280" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#FAF9F7">REST API &amp; Headless</text>
+        <text x="280" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#D5C4B2">8 Vendor Integrations</text>
+        <line x1="350" y1="60" x2="405" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="405" y="30" width="145" height="60" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="477" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">CRM, Dining &amp; POS</text>
+        <text x="477" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#4E4C48">Front &amp; Back of House</text>
       </svg>`
     },
     'workspace-club': {
@@ -100,17 +113,17 @@
         'Continuous user-testing program informing personalized member experiences'
       ],
       diagram: `<svg viewBox="0 0 560 120" role="img" aria-label="Architecture topology: 4 Distributed Squads across UK and North America deliver the Web, iOS, and CRM Stack with +120% speed and UX across 9 Club Locations in London, NYC, and LA." fill="none">
-        <rect x="10" y="30" width="150" height="60" fill="#FAFAFA" stroke="#111111"/>
-        <text x="85" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">4 Distributed Squads</text>
-        <text x="85" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#5E5D58">UK &amp; North America</text>
-        <line x1="160" y1="60" x2="210" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="210" y="30" width="145" height="60" fill="#111111"/>
-        <text x="282" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#FAFAFA">Web, iOS &amp; CRM Stack</text>
-        <text x="282" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#B29D87">+120% Speed &amp; UX</text>
-        <line x1="355" y1="60" x2="405" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="405" y="30" width="145" height="60" fill="#FAFAFA" stroke="#111111"/>
-        <text x="477" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">9 Club Locations</text>
-        <text x="477" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#5E5D58">London · NYC · LA</text>
+        <rect x="10" y="30" width="150" height="60" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="85" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">4 Distributed Squads</text>
+        <text x="85" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#4E4C48">UK &amp; North America</text>
+        <line x1="160" y1="60" x2="210" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="210" y="30" width="145" height="60" fill="#151413"/>
+        <text x="282" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#FAF9F7">Web, iOS &amp; CRM Stack</text>
+        <text x="282" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#D5C4B2">+120% Speed &amp; UX</text>
+        <line x1="355" y1="60" x2="405" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="405" y="30" width="145" height="60" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="477" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">9 Club Locations</text>
+        <text x="477" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#4E4C48">London · NYC · LA</text>
       </svg>`
     },
     'broadcast-studio': {
@@ -126,17 +139,17 @@
         '3× Ovation Awards for digital imagination and execution'
       ],
       diagram: `<svg viewBox="0 0 560 120" role="img" aria-label="Architecture topology: Broadcast and Studio IP drives Interactive and Voting platforms across iOS, Android, and Web, feeding Fan Commerce and VOD with +26% merchandise revenue." fill="none">
-        <rect x="10" y="30" width="150" height="60" fill="#111111"/>
-        <text x="85" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#FAFAFA">Broadcast &amp; Studio IP</text>
-        <text x="85" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#B29D87">Primetime &amp; Film</text>
-        <line x1="160" y1="60" x2="210" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="210" y="30" width="145" height="60" fill="#FAFAFA" stroke="#111111"/>
-        <text x="282" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">Interactive &amp; Voting</text>
-        <text x="282" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#5E5D58">iOS · Android · Web</text>
-        <line x1="355" y1="60" x2="405" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="405" y="30" width="145" height="60" fill="#FAFAFA" stroke="#111111"/>
-        <text x="477" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">Fan Commerce &amp; VOD</text>
-        <text x="477" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#5E5D58">+26% Merch Revenue</text>
+        <rect x="10" y="30" width="150" height="60" fill="#151413"/>
+        <text x="85" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#FAF9F7">Broadcast &amp; Studio IP</text>
+        <text x="85" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#D5C4B2">Primetime &amp; Film</text>
+        <line x1="160" y1="60" x2="210" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="210" y="30" width="145" height="60" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="282" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">Interactive &amp; Voting</text>
+        <text x="282" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#4E4C48">iOS · Android · Web</text>
+        <line x1="355" y1="60" x2="405" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="405" y="30" width="145" height="60" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="477" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">Fan Commerce &amp; VOD</text>
+        <text x="477" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#4E4C48">+26% Merch Revenue</text>
       </svg>`
     },
     'growth-commerce': {
@@ -152,17 +165,17 @@
         '+56% customer reach growth across digital channels in 60 days'
       ],
       diagram: `<svg viewBox="0 0 560 120" role="img" aria-label="Architecture topology: 100+ UX Experiments running 9 to 12 cycles per month optimize Booking and Funnel UX across Retail and Luxury Travel, delivering £1M to £2M validated ROI." fill="none">
-        <rect x="10" y="30" width="150" height="60" fill="#FAFAFA" stroke="#111111"/>
-        <text x="85" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">100+ UX Experiments</text>
-        <text x="85" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#5E5D58">9–12 Cycles / Month</text>
-        <line x1="160" y1="60" x2="210" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="210" y="30" width="145" height="60" fill="#111111"/>
-        <text x="282" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#FAFAFA">Booking &amp; Funnel UX</text>
-        <text x="282" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#B29D87">Retail &amp; Luxury Travel</text>
-        <line x1="355" y1="60" x2="405" y2="60" stroke="#8A7662" stroke-width="1.5"/>
-        <rect x="405" y="30" width="145" height="60" fill="#FAFAFA" stroke="#111111"/>
-        <text x="477" y="57" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#111111">£1M–£2M Uplift</text>
-        <text x="477" y="73" text-anchor="middle" font-family="${SVG_FONT}" font-size="9" fill="#5E5D58">Validated ROI</text>
+        <rect x="10" y="30" width="150" height="60" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="85" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">100+ UX Experiments</text>
+        <text x="85" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#4E4C48">9–12 Cycles / Month</text>
+        <line x1="160" y1="60" x2="210" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="210" y="30" width="145" height="60" fill="#151413"/>
+        <text x="282" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#FAF9F7">Booking &amp; Funnel UX</text>
+        <text x="282" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#D5C4B2">Retail &amp; Luxury Travel</text>
+        <line x1="355" y1="60" x2="405" y2="60" stroke="#6E5B48" stroke-width="1.5"/>
+        <rect x="405" y="30" width="145" height="60" fill="#FAF9F7" stroke="#1A1918"/>
+        <text x="477" y="56" text-anchor="middle" font-family="${SVG_FONT}" font-size="10.5" fill="#1A1918">£1M–£2M Uplift</text>
+        <text x="477" y="74" text-anchor="middle" font-family="${SVG_FONT}" font-size="10" fill="#4E4C48">Validated ROI</text>
       </svg>`
     }
   };
@@ -195,16 +208,19 @@
     });
   });
 
-  // Slide-Over Architecture Drawer
+  // Slide-Over Architecture Drawer with Sequential Navigation
   const drawer = document.getElementById('caseDrawer');
   const backdrop = document.getElementById('drawerBackdrop');
   const panel = document.getElementById('drawerPanel');
   const closeBtn = document.getElementById('closeDrawerBtn');
+  const prevBtn = document.getElementById('drawerPrevBtn');
+  const nextBtn = document.getElementById('drawerNextBtn');
   const pageLandmarks = document.querySelectorAll('header, main, footer');
   const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   let lastFocused = null;
   let closeTimer = null;
+  let currentCaseKey = null;
 
   function setPageInert(isInert) {
     pageLandmarks.forEach((el) => {
@@ -216,17 +232,15 @@
     });
   }
 
-  function openDrawer(caseKey) {
+  function renderCaseContent(caseKey) {
     const data = CASE_STUDIES[caseKey];
-    if (!data || !drawer) return;
+    if (!data) return;
 
-    if (closeTimer) {
-      clearTimeout(closeTimer);
-      closeTimer = null;
-    }
+    currentCaseKey = caseKey;
+    const index = CASE_ORDER.indexOf(caseKey);
+    const posLabel = `Case ${String(index + 1).padStart(2, '0')} / ${String(CASE_ORDER.length).padStart(2, '0')}`;
 
-    lastFocused = document.activeElement;
-
+    document.getElementById('drawerPosition').textContent = posLabel;
     document.getElementById('drawerSector').textContent = data.sector;
     document.getElementById('drawerTitle').textContent = data.title;
     document.getElementById('drawerDiagram').innerHTML = data.diagram;
@@ -250,6 +264,19 @@
     });
 
     panel.scrollTop = 0;
+  }
+
+  function openDrawer(caseKey) {
+    if (!CASE_STUDIES[caseKey] || !drawer) return;
+
+    if (closeTimer) {
+      clearTimeout(closeTimer);
+      closeTimer = null;
+    }
+
+    lastFocused = document.activeElement;
+    renderCaseContent(caseKey);
+
     drawer.hidden = false;
     document.body.style.overflow = 'hidden';
     setPageInert(true);
@@ -259,6 +286,13 @@
     });
 
     closeBtn.focus();
+  }
+
+  function stepCase(delta) {
+    if (!currentCaseKey) return;
+    const idx = CASE_ORDER.indexOf(currentCaseKey);
+    const nextIdx = (idx + delta + CASE_ORDER.length) % CASE_ORDER.length;
+    renderCaseContent(CASE_ORDER[nextIdx]);
   }
 
   function closeDrawer() {
@@ -279,7 +313,7 @@
     if (reducedMotionQuery.matches) {
       finishClose();
     } else {
-      closeTimer = window.setTimeout(finishClose, 280);
+      closeTimer = window.setTimeout(finishClose, 300);
     }
   }
 
@@ -287,16 +321,166 @@
     trigger.addEventListener('click', () => openDrawer(trigger.dataset.case));
   });
 
-  if (closeBtn) {
-    closeBtn.addEventListener('click', closeDrawer);
-  }
-  if (backdrop) {
-    backdrop.addEventListener('click', closeDrawer);
-  }
+  if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+  if (backdrop) backdrop.addEventListener('click', closeDrawer);
+  if (prevBtn) prevBtn.addEventListener('click', () => stepCase(-1));
+  if (nextBtn) nextBtn.addEventListener('click', () => stepCase(1));
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && drawer && !drawer.hidden) {
-      closeDrawer();
+    if (drawer && !drawer.hidden) {
+      if (e.key === 'Escape') {
+        closeDrawer();
+      } else if (e.key === 'ArrowLeft') {
+        stepCase(-1);
+      } else if (e.key === 'ArrowRight') {
+        stepCase(1);
+      }
+    } else if (contactDrawer && !contactDrawer.hidden && e.key === 'Escape') {
+      closeContactDrawer();
     }
   });
+
+  // Slide-Over Contact Form Drawer
+  const contactDrawer = document.getElementById('contactDrawer');
+  const contactBackdrop = document.getElementById('contactBackdrop');
+  const contactPanel = document.getElementById('contactPanel');
+  const closeContactBtn = document.getElementById('closeContactBtn');
+  const contactForm = document.getElementById('contactForm');
+  const contactNameInput = document.getElementById('contactName');
+  const contactStatus = document.getElementById('contactStatus');
+  const contactSubmitBtn = document.getElementById('contactSubmitBtn');
+
+  let contactLastFocused = null;
+  let contactCloseTimer = null;
+
+  function showContactStatus(message, type) {
+    if (!contactStatus) return;
+    contactStatus.textContent = message;
+    contactStatus.classList.remove('is-error', 'is-success');
+    if (type) contactStatus.classList.add(type);
+    contactStatus.hidden = false;
+  }
+
+  function openContactDrawer() {
+    if (!contactDrawer) return;
+
+    if (contactCloseTimer) {
+      clearTimeout(contactCloseTimer);
+      contactCloseTimer = null;
+    }
+
+    contactLastFocused = document.activeElement;
+    if (contactStatus) contactStatus.hidden = true;
+    contactPanel.scrollTop = 0;
+
+    contactDrawer.hidden = false;
+    document.body.style.overflow = 'hidden';
+    setPageInert(true);
+
+    requestAnimationFrame(() => {
+      contactDrawer.classList.add('is-open');
+    });
+
+    if (contactNameInput) {
+      contactNameInput.focus();
+    } else if (closeContactBtn) {
+      closeContactBtn.focus();
+    }
+  }
+
+  function closeContactDrawer() {
+    if (!contactDrawer || contactDrawer.hidden) return;
+
+    contactDrawer.classList.remove('is-open');
+    document.body.style.overflow = '';
+    setPageInert(false);
+
+    const finishClose = () => {
+      contactDrawer.hidden = true;
+      contactCloseTimer = null;
+      if (contactLastFocused && typeof contactLastFocused.focus === 'function') {
+        contactLastFocused.focus();
+      }
+    };
+
+    if (reducedMotionQuery.matches) {
+      finishClose();
+    } else {
+      contactCloseTimer = window.setTimeout(finishClose, 300);
+    }
+  }
+
+  document.querySelectorAll('[data-open-contact]').forEach((trigger) => {
+    trigger.addEventListener('click', openContactDrawer);
+  });
+
+  if (closeContactBtn) closeContactBtn.addEventListener('click', closeContactDrawer);
+  if (contactBackdrop) contactBackdrop.addEventListener('click', closeContactDrawer);
+
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const formData = new FormData(contactForm);
+      const name = String(formData.get('name') || '').trim();
+      const email = String(formData.get('email') || '').trim();
+      const message = String(formData.get('message') || '').trim();
+      const honeypot = String(formData.get('_gotcha') || '').trim();
+
+      if (honeypot) {
+        contactForm.reset();
+        showContactStatus('Thank you — your message has been received.', 'is-success');
+        return;
+      }
+
+      if (!name || !email || !message) {
+        showContactStatus('Please complete your name, email address, and message.', 'is-error');
+        return;
+      }
+
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        showContactStatus('Please enter a valid email address.', 'is-error');
+        return;
+      }
+
+      if (!CONTACT_FORM_ENDPOINT) {
+        showContactStatus(
+          'Form endpoint not configured yet. Add your Formspree URL to CONTACT_FORM_ENDPOINT in app.js to deliver messages.',
+          'is-error'
+        );
+        return;
+      }
+
+      contactSubmitBtn.disabled = true;
+      contactSubmitBtn.textContent = 'Sending…';
+
+      try {
+        const response = await fetch(CONTACT_FORM_ENDPOINT, {
+          method: 'POST',
+          headers: {
+            Accept: 'application/json',
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({
+            name,
+            email,
+            message,
+            _subject: 'New inquiry via MYTCH.NET'
+          })
+        });
+
+        if (response.ok) {
+          contactForm.reset();
+          showContactStatus('Thank you — your message has been sent. I will follow up shortly.', 'is-success');
+        } else {
+          showContactStatus('Unable to send right now. Please try again in a moment.', 'is-error');
+        }
+      } catch (_err) {
+        showContactStatus('Network error while sending. Please check your connection and try again.', 'is-error');
+      } finally {
+        contactSubmitBtn.disabled = false;
+        contactSubmitBtn.textContent = 'Send Message →';
+      }
+    });
+  }
 })();

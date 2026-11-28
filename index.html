@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mytch Parks — Digital Product &amp; Ecosystem Architecture</title>
   <meta name="description" content="Twenty years building digital products, proprietary platforms, and practical AI infrastructure across US broadcast networks, global entertainment studios, private members' clubs, lifestyle hospitality, and luxury co-ownership." />
-  <meta name="theme-color" content="#FAFAFA" />
+  <meta name="theme-color" content="#FAF9F7" />
   <link rel="canonical" href="https://www.mytch.net/" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 
@@ -37,11 +37,7 @@
       "@type": "Person",
       "name": "Mytch Parks",
       "url": "https://www.mytch.net/",
-      "email": "mailto:mytch@mytch.net",
       "jobTitle": "Digital Product & Ecosystem Architect",
-      "sameAs": [
-        "https://www.linkedin.com/in/mytch"
-      ],
       "alumniOf": [
         {
           "@type": "CollegeOrUniversity",
@@ -58,39 +54,47 @@
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
 
-  <!-- Sticky Navigation -->
+  <!-- Minimalist Architectural Header -->
   <header class="site-header">
     <div class="container site-header__inner">
       <a href="#" class="site-brand">MYTCH.NET</a>
       <nav aria-label="Primary Navigation" class="site-nav">
-        <a href="#work">Selected Work</a>
-        <a href="#craft">Roots &amp; Craft</a>
+        <a href="#work"><span class="site-nav__full-label">Selected Work</span><span class="site-nav__short-label">Work</span></a>
+        <a href="#craft"><span class="site-nav__full-label">Roots &amp; Craft</span><span class="site-nav__short-label">Craft</span></a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Section 01: Hero -->
-    <section class="hero editorial-grid">
+    <!-- Section 01: Editorial Hero -->
+    <section class="hero">
       <div class="container hero__inner">
         <div class="hero__grid">
           <div class="hero__copy">
-            <p class="eyebrow">01 / Mytch Parks · Product &amp; Ecosystem Architecture</p>
             <h1 class="hero__title">
-              Designing how digital products—and the businesses behind them—actually run.
+              Designing how digital products—and the businesses behind <span class="nowrap">them—</span>&#8203;<em>actually&nbsp;run.</em>
             </h1>
-            <p class="hero__lead">
-              For twenty years, my work has lived where culture, hospitality, and technology meet—spanning
-              <strong>US national television, global entertainment studios, private members’ clubs, international hotels,</strong>
-              and <strong>luxury co-ownership</strong>. Somewhere along the way, I realized the best member experiences only happen when the behind-the-scenes operations work just as well. Now I partner directly with founders and executive teams to build custom platforms, smart AI infrastructure, and collaborative product teams from the ground up.
-            </p>
+            <div class="hero__prose">
+              <p>
+                For twenty years, my work has lived where culture, hospitality, and technology meet—spanning
+                <strong>US national television, global studios, private members’ clubs, international hotels,</strong>
+                and <strong>luxury co-ownership</strong>.
+              </p>
+              <p>
+                The best member experiences only happen when the operations behind them work just as well. I partner directly with founders and executive teams to architect proprietary platforms, practical AI infrastructure, and high-trust product teams from the ground up.
+              </p>
+            </div>
+            <div class="hero__actions">
+              <a href="#work" class="btn-editorial">Explore Selected Work <span aria-hidden="true">↓</span></a>
+              <button type="button" class="link-editorial" data-open-contact aria-haspopup="dialog">Get in Touch <span aria-hidden="true">→</span></button>
+            </div>
           </div>
 
-          <!-- Architectural Visual Plate -->
-          <div class="hero__plate-col">
-            <div class="visual-plate">
-              <div class="visual-plate__frame">
+          <!-- Architectural Gallery Plate -->
+          <div class="hero__media">
+            <figure class="hero__figure">
+              <div class="hero__frame">
                 <img
                   src="assets/hero-architecture.jpg"
                   alt="Minimalist monochrome architectural interior with honed travertine stone and geometric daylight shadows"
@@ -98,28 +102,49 @@
                   height="716"
                   loading="eager"
                   decoding="async"
-                  class="visual-plate__img"
+                  class="hero__img"
                 />
-                <div class="visual-plate__inset" aria-hidden="true"></div>
               </div>
-              <div class="tag-list">
-                <span class="tag">Hospitality &amp; Co-Ownership</span>
-                <span class="tag">Members' Clubs</span>
-                <span class="tag">Broadcast &amp; Streaming</span>
-                <span class="tag">AI &amp; Internal Platforms</span>
-              </div>
-            </div>
+              <figcaption class="hero__caption">
+                <span>London &amp; the U.S.</span>
+                <span>20+ Years · Platforms &amp; AI</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Scannable Practice Index Ledger -->
+        <div class="practice-ledger" aria-label="Core Practice Areas">
+          <div class="practice-ledger__item">
+            <span class="practice-ledger__num">01</span>
+            <span class="practice-ledger__title">Hospitality &amp; Co-Ownership</span>
+            <span class="practice-ledger__sub">100+ residences, direct booking flagships, automated billing</span>
+          </div>
+          <div class="practice-ledger__item">
+            <span class="practice-ledger__num">02</span>
+            <span class="practice-ledger__title">Private Members' Clubs</span>
+            <span class="practice-ledger__sub">Member apps, venue POS, transatlantic workspace scale</span>
+          </div>
+          <div class="practice-ledger__item">
+            <span class="practice-ledger__num">03</span>
+            <span class="practice-ledger__title">Broadcast &amp; Streaming</span>
+            <span class="practice-ledger__sub">Primetime interactive hubs, live voting, studio catalogues</span>
+          </div>
+          <div class="practice-ledger__item">
+            <span class="practice-ledger__num">04</span>
+            <span class="practice-ledger__title">AI &amp; Internal Platforms</span>
+            <span class="practice-ledger__sub">Org-wide AI connectors, bespoke ops tooling, zero SaaS bloat</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Section 02: Selected Work & Interactive Architecture -->
-    <section id="work" class="section anchor-section">
+    <section id="work" class="section section--white anchor-section">
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="eyebrow">02 / Selected Work</p>
+            <p class="eyebrow">01 / Selected Work</p>
             <h2 class="section-title">Systems, Platforms &amp; Digital Ecosystems</h2>
           </div>
           <p id="filterStatusCount" aria-live="polite" class="filter-status">
@@ -127,35 +152,36 @@
           </p>
         </div>
 
-        <!-- Sector Filter Bar -->
+        <!-- Underlined Editorial Sector Filter Tabs -->
         <div role="group" aria-label="Filter case studies by sector" class="filter-bar">
           <button type="button" data-filter="all" aria-pressed="true" class="filter-btn is-active">
-            All Sectors
+            All <span class="filter-btn__count">06</span>
           </button>
           <button type="button" data-filter="hospitality" aria-pressed="false" class="filter-btn">
-            Hospitality &amp; Co-Ownership
+            Hospitality &amp; Co-Ownership <span class="filter-btn__count">02</span>
           </button>
           <button type="button" data-filter="clubs" aria-pressed="false" class="filter-btn">
-            Members' Clubs
+            Members' Clubs <span class="filter-btn__count">02</span>
           </button>
           <button type="button" data-filter="entertainment" aria-pressed="false" class="filter-btn">
-            Broadcast &amp; Entertainment
+            Broadcast &amp; Entertainment <span class="filter-btn__count">01</span>
           </button>
           <button type="button" data-filter="commerce" aria-pressed="false" class="filter-btn">
-            Growth &amp; Commerce
+            Growth &amp; Commerce <span class="filter-btn__count">01</span>
           </button>
         </div>
 
-        <!-- Case Study Cards Grid -->
+        <!-- Case Study Monograph Grid -->
         <div id="work-grid" class="work-grid">
 
           <!-- Card 1 -->
           <article data-category="hospitality" class="case-card">
             <div>
-              <div class="case-card__meta">
+              <div class="case-card__top">
                 <span class="case-card__sector">Hospitality &amp; Co-Ownership</span>
-                <span class="case-card__scope">11 Markets · 100+ Properties</span>
+                <span class="case-card__index">01</span>
               </div>
+              <span class="case-card__scope">11 Markets · 100+ Properties</span>
               <h3 class="case-card__title">
                 Proprietary Operations, Automated Billing &amp; Enterprise AI Architecture
               </h3>
@@ -164,9 +190,9 @@
               </p>
             </div>
             <div class="case-card__footer">
-              <span>47 Annual Launches · Zero Legacy Licenses</span>
+              <span class="case-card__metric">47 Annual Launches · Zero Legacy Licenses</span>
               <button type="button" class="case-card__trigger" data-case="coownership" aria-haspopup="dialog">
-                Architecture ↗<span class="sr-only">: Proprietary Operations, Automated Billing and Enterprise AI Architecture</span>
+                Inspect Architecture →<span class="sr-only">: Proprietary Operations, Automated Billing and Enterprise AI Architecture</span>
               </button>
             </div>
           </article>
@@ -174,10 +200,11 @@
           <!-- Card 2 -->
           <article data-category="hospitality" class="case-card">
             <div>
-              <div class="case-card__meta">
+              <div class="case-card__top">
                 <span class="case-card__sector">International Lifestyle Hospitality</span>
-                <span class="case-card__scope">6 Global Brands · 10 Flagships</span>
+                <span class="case-card__index">02</span>
               </div>
+              <span class="case-card__scope">6 Global Brands · 10 Flagships</span>
               <h3 class="case-card__title">
                 Multi-Brand Digital Flagships &amp; In-House Publishing Engine
               </h3>
@@ -186,9 +213,9 @@
               </p>
             </div>
             <div class="case-card__footer">
-              <span>100% In-House Content Operations</span>
+              <span class="case-card__metric">100% In-House Content Operations</span>
               <button type="button" class="case-card__trigger" data-case="lifestyle-hotels" aria-haspopup="dialog">
-                Architecture ↗<span class="sr-only">: Multi-Brand Digital Flagships and In-House Publishing Engine</span>
+                Inspect Architecture →<span class="sr-only">: Multi-Brand Digital Flagships and In-House Publishing Engine</span>
               </button>
             </div>
           </article>
@@ -196,10 +223,11 @@
           <!-- Card 3 -->
           <article data-category="clubs" class="case-card">
             <div>
-              <div class="case-card__meta">
+              <div class="case-card__top">
                 <span class="case-card__sector">Members' Club &amp; Live Music Venue</span>
-                <span class="case-card__scope">Web · iOS · Venue POS</span>
+                <span class="case-card__index">03</span>
               </div>
+              <span class="case-card__scope">Web · iOS · Venue POS</span>
               <h3 class="case-card__title">
                 Unified Member App, Headless CMS &amp; Front-of-House Ecosystem
               </h3>
@@ -208,9 +236,9 @@
               </p>
             </div>
             <div class="case-card__footer">
-              <span>REST API · 8 Integrated Partners</span>
+              <span class="case-card__metric">REST API · 8 Integrated Partners</span>
               <button type="button" class="case-card__trigger" data-case="music-club" aria-haspopup="dialog">
-                Architecture ↗<span class="sr-only">: Unified Member App, Headless CMS and Front-of-House Ecosystem</span>
+                Inspect Architecture →<span class="sr-only">: Unified Member App, Headless CMS and Front-of-House Ecosystem</span>
               </button>
             </div>
           </article>
@@ -218,10 +246,11 @@
           <!-- Card 4 -->
           <article data-category="clubs" class="case-card">
             <div>
-              <div class="case-card__meta">
+              <div class="case-card__top">
                 <span class="case-card__sector">Private Members' Workspace Network</span>
-                <span class="case-card__scope">UK &amp; US Expansion</span>
+                <span class="case-card__index">04</span>
               </div>
+              <span class="case-card__scope">UK &amp; US Expansion · 2 to 9 Clubs</span>
               <h3 class="case-card__title">
                 Scaling Member Journeys Across Transatlantic Locations
               </h3>
@@ -230,9 +259,9 @@
               </p>
             </div>
             <div class="case-card__footer">
-              <span>+120% Journey Performance</span>
+              <span class="case-card__metric">+120% Journey Performance</span>
               <button type="button" class="case-card__trigger" data-case="workspace-club" aria-haspopup="dialog">
-                Architecture ↗<span class="sr-only">: Scaling Member Journeys Across Transatlantic Locations</span>
+                Inspect Architecture →<span class="sr-only">: Scaling Member Journeys Across Transatlantic Locations</span>
               </button>
             </div>
           </article>
@@ -240,10 +269,11 @@
           <!-- Card 5 -->
           <article data-category="entertainment" class="case-card">
             <div>
-              <div class="case-card__meta">
+              <div class="case-card__top">
                 <span class="case-card__sector">US Broadcast &amp; Global Entertainment</span>
-                <span class="case-card__scope">Primetime · Streaming · Live</span>
+                <span class="case-card__index">05</span>
               </div>
+              <span class="case-card__scope">Primetime · Streaming · Live Interactive</span>
               <h3 class="case-card__title">
                 Primetime Interactive Networks, Fan Communities &amp; Cross-Device Film Catalogues
               </h3>
@@ -252,9 +282,9 @@
               </p>
             </div>
             <div class="case-card__footer">
-              <span>+26% Merch Lift · 3× Ovation Awards</span>
+              <span class="case-card__metric">+26% Merch Lift · 3× Ovation Awards</span>
               <button type="button" class="case-card__trigger" data-case="broadcast-studio" aria-haspopup="dialog">
-                Architecture ↗<span class="sr-only">: Primetime Interactive Networks, Fan Communities and Cross-Device Film Catalogues</span>
+                Inspect Architecture →<span class="sr-only">: Primetime Interactive Networks, Fan Communities and Cross-Device Film Catalogues</span>
               </button>
             </div>
           </article>
@@ -262,10 +292,11 @@
           <!-- Card 6 -->
           <article data-category="commerce" class="case-card">
             <div>
-              <div class="case-card__meta">
+              <div class="case-card__top">
                 <span class="case-card__sector">Optimization &amp; Travel Commerce</span>
-                <span class="case-card__scope">Experimentation · Booking</span>
+                <span class="case-card__index">06</span>
               </div>
+              <span class="case-card__scope">Experimentation · Luxury Travel Booking</span>
               <h3 class="case-card__title">
                 High-Velocity Conversion Experimentation &amp; Luxury Travel Platforms
               </h3>
@@ -274,9 +305,9 @@
               </p>
             </div>
             <div class="case-card__footer">
-              <span>£1M–£2M Revenue Uplift · 100+ Tests</span>
+              <span class="case-card__metric">£1M–£2M Revenue Uplift · 100+ Tests</span>
               <button type="button" class="case-card__trigger" data-case="growth-commerce" aria-haspopup="dialog">
-                Architecture ↗<span class="sr-only">: High-Velocity Conversion Experimentation and Luxury Travel Platforms</span>
+                Inspect Architecture →<span class="sr-only">: High-Velocity Conversion Experimentation and Luxury Travel Platforms</span>
               </button>
             </div>
           </article>
@@ -285,12 +316,12 @@
       </div>
     </section>
 
-    <!-- Section 03: Cultural Roots & Craft -->
-    <section id="craft" class="section section--stone anchor-section">
+    <!-- Section 03: Roots & Craft (Warm Taupe Editorial Band) -->
+    <section id="craft" class="section section--taupe anchor-section">
       <div class="container">
         <div class="section-header--craft">
-          <p class="eyebrow">03 / Roots &amp; Craft</p>
-          <h2 class="section-title">Education, Cultural Credibility &amp; Recognition</h2>
+          <p class="eyebrow">02 / Roots &amp; Craft</p>
+          <h2 class="section-title">Education &amp; Industry Recognition</h2>
         </div>
 
         <div class="craft-grid">
@@ -308,26 +339,6 @@
                 <span>Minneapolis College of Art and Design</span>
               </li>
             </ul>
-          </div>
-
-          <!-- Music & Counterculture Roots -->
-          <div class="craft-card craft-card--split">
-            <div>
-              <span class="craft-card__label">Music &amp; Visual Culture</span>
-              <h3 class="craft-card__title">The Nerve Agents — “Carry On”</h3>
-              <p class="craft-card__body">
-                Original album cover artwork credit and early digital design for national music tours—grounding every digital product in authentic subculture, visual craft, and audience emotion.
-              </p>
-            </div>
-            <!-- Minimalist Vinyl / Sleeve Graphic -->
-            <div class="vinyl-meta">
-              <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-                <rect x="1" y="1" width="32" height="32" fill="#111111" />
-                <circle cx="31" cy="22" r="11" fill="#2A2927" stroke="#8A7662" stroke-width="1" />
-                <circle cx="31" cy="22" r="3" fill="#FAFAFA" />
-              </svg>
-              <span>Cover Art &amp; Tour Digital Design</span>
-            </div>
           </div>
 
           <!-- Awards & Recognition -->
@@ -354,7 +365,7 @@
     </section>
   </main>
 
-  <!-- Footer / Contact -->
+  <!-- Footer / Correspondence -->
   <footer id="contact" class="site-footer anchor-section">
     <div class="container">
       <div class="footer-top">
@@ -367,18 +378,15 @@
         <div class="footer-top__links">
           <div class="footer-links">
             <div>
-              <a href="mailto:mytch@mytch.net" class="footer-email">mytch@mytch.net</a>
-            </div>
-            <div>
-              <a href="https://www.linkedin.com/in/mytch" target="_blank" rel="noopener noreferrer" class="footer-linkedin">
-                LinkedIn Profile ↗
-              </a>
+              <button type="button" class="btn-editorial btn-editorial--on-dark" data-open-contact aria-haspopup="dialog">
+                Get in Touch <span aria-hidden="true">→</span>
+              </button>
             </div>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Mytch Parks · UK / US</span>
+        <span>© 2026 Mytch Parks · London &amp; the U.S.</span>
         <span>Product Strategy, Operations &amp; Digital Ecosystems</span>
       </div>
     </div>
@@ -388,33 +396,99 @@
   <div id="caseDrawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
     <div id="drawerBackdrop" class="drawer__backdrop"></div>
     <aside id="drawerPanel" class="drawer__panel">
-      <div class="drawer__top">
-        <span id="drawerSector" class="drawer__sector">Sector</span>
-        <button id="closeDrawerBtn" type="button" class="drawer__close">Close [ESC]</button>
+      <div>
+        <div class="drawer__top">
+          <div class="drawer__meta-group">
+            <span id="drawerPosition" class="drawer__position">Case 01 / 06</span>
+            <span id="drawerSector" class="drawer__sector">Sector</span>
+          </div>
+          <button id="closeDrawerBtn" type="button" class="drawer__close">
+            Close<span class="drawer__esc-hint">[ESC]</span>
+          </button>
+        </div>
+
+        <h3 id="drawerTitle" class="drawer__title"></h3>
+
+        <!-- Responsive SVG Architecture Topology -->
+        <div class="drawer__diagram-box">
+          <p class="drawer__diagram-label">System &amp; Ecosystem Topology</p>
+          <div id="drawerDiagram" class="drawer__diagram"></div>
+        </div>
+
+        <div class="drawer__sections">
+          <div>
+            <h4 class="drawer__subheading">Context &amp; Operational Challenge</h4>
+            <p id="drawerContext"></p>
+          </div>
+          <div>
+            <h4 class="drawer__subheading">Architecture &amp; Execution</h4>
+            <p id="drawerExecution"></p>
+          </div>
+          <div class="drawer__outcomes-wrap">
+            <h4 class="drawer__subheading">Measured Outcomes</h4>
+            <ul id="drawerOutcomes" class="drawer__outcomes"></ul>
+          </div>
+        </div>
       </div>
 
-      <h3 id="drawerTitle" class="drawer__title"></h3>
+      <nav class="drawer__nav" aria-label="Browse case studies">
+        <button id="drawerPrevBtn" type="button" class="drawer__nav-btn">← Previous Case</button>
+        <button id="drawerNextBtn" type="button" class="drawer__nav-btn">Next Case →</button>
+      </nav>
+    </aside>
+  </div>
 
-      <!-- Dynamic SVG Architecture Topology -->
-      <div class="drawer__diagram-box">
-        <p class="drawer__diagram-label">System &amp; Ecosystem Topology</p>
-        <div id="drawerDiagram" class="drawer__diagram"></div>
+  <!-- Slide-Over Contact Form Drawer -->
+  <div id="contactDrawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="contactDrawerTitle" hidden>
+    <div id="contactBackdrop" class="drawer__backdrop"></div>
+    <aside id="contactPanel" class="drawer__panel drawer__panel--narrow">
+      <div>
+        <div class="drawer__top">
+          <div class="drawer__meta-group">
+            <span class="drawer__position">Direct Inquiry</span>
+            <span class="drawer__sector">Correspondence</span>
+          </div>
+          <button id="closeContactBtn" type="button" class="drawer__close">
+            Close<span class="drawer__esc-hint">[ESC]</span>
+          </button>
+        </div>
+
+        <h3 id="contactDrawerTitle" class="drawer__title">Get in Touch</h3>
+        <p class="contact-form__intro">
+          Share a brief note on your product vision, operational challenge, or advisory inquiry.
+        </p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <!-- Honeypot field for spam protection -->
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true" />
+          <input type="hidden" name="_subject" value="New inquiry via MYTCH.NET" />
+
+          <div class="form-field">
+            <label for="contactName" class="form-field__label">Your Name</label>
+            <input id="contactName" name="name" type="text" required autocomplete="name" placeholder="Jane Doe" class="form-field__input" />
+          </div>
+
+          <div class="form-field">
+            <label for="contactEmail" class="form-field__label">Your Email</label>
+            <input id="contactEmail" name="email" type="email" required autocomplete="email" placeholder="jane@company.com" class="form-field__input" />
+          </div>
+
+          <div class="form-field">
+            <label for="contactMessage" class="form-field__label">Message</label>
+            <textarea id="contactMessage" name="message" rows="4" required placeholder="Tell me briefly what you are building or looking to solve." class="form-field__input form-field__textarea"></textarea>
+          </div>
+
+          <div id="contactStatus" class="contact-form__status" role="status" aria-live="polite" hidden></div>
+
+          <div class="contact-form__actions">
+            <button id="contactSubmitBtn" type="submit" class="btn-editorial">Send Message →</button>
+          </div>
+        </form>
       </div>
 
-      <div class="drawer__sections">
-        <div>
-          <h4 class="drawer__subheading">Context &amp; Operational Challenge</h4>
-          <p id="drawerContext"></p>
-        </div>
-        <div>
-          <h4 class="drawer__subheading">Architecture &amp; Execution</h4>
-          <p id="drawerExecution"></p>
-        </div>
-        <div class="drawer__outcomes-wrap">
-          <h4 class="drawer__subheading">Measured Outcomes</h4>
-          <ul id="drawerOutcomes" class="drawer__outcomes"></ul>
-        </div>
-      </div>
+      <p class="contact-form__footnote">
+        Responses typically within one to two business days · London &amp; the U.S.
+      </p>
     </aside>
   </div>
 
